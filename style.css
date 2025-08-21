@@ -1,0 +1,301 @@
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 100px; 
+    
+}
+.ol{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+    align-items: center;
+    
+
+}
+
+.signin{
+    background-color: navy;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 5px 10px 5px 5px;
+}
+
+
+
+
+.a{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    border: 5px solid black;
+}
+.rb{
+    position: relative;
+}
+.rb:hover>.a{
+    display: block;
+}
+
+
+
+
+
+.b{
+    display:none;
+    height: 80px;
+    width: 100px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+     border: 5px solid black;
+}
+.tb{
+    position: relative;
+}
+.tb:hover>.b{
+    display: block;
+}
+
+
+
+
+
+
+.c{
+    display:none;
+    height: 60px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    
+}
+.ps{
+    position: relative;
+}
+.ps:hover>.c{
+    display: block;
+}
+
+.one{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    
+}
+.payments{
+    position: relative;
+}
+.payments:hover>.one{
+    display: block;
+}
+.two{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    
+}
+.lcc{
+    position: relative;
+}
+.lcc:hover>.two{
+    display: block;
+}
+.three{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+    
+}
+.wealth{
+    position: relative;
+}
+.wealth:hover>.three{
+    display: block;
+}
+
+
+
+
+
+.d{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.pb{
+    position: relative;
+}
+.pb:hover>.d{
+    display: block;
+}
+.four{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.op{
+    position: relative;
+}
+.op:hover>.four{
+    display: block;
+}
+.five{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.ofp{
+    position: relative;
+}
+.ofp:hover>.five{
+    display: block;
+}
+.six{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.bs{
+    position: relative;
+}
+.bs:hover>.six{
+    display: block;
+}
+.seven{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.bl{
+    position: relative;
+}
+.bl:hover>.seven{
+    display: block;
+}
+.e{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.com{
+    position: relative;
+}
+.com:hover>.e{
+    display: block;
+}
+.eight{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.s{
+    position: relative;
+}
+.s:hover>.eight{
+    display: block;
+}
+
+.nine{
+    display:none;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 30px;
+    left: 0px;
+}
+.CSR{
+    position: relative;
+}
+.CSR:hover>.nine{
+    display: block;
+}
+
+div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card1{
+    background-color: green;
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+    text-align: top;
+    
+}
+.card2{
+    background-color:red;
+    height: 300px;
+    width: 600px;
+    border-radius: 10px;
+    text-align: top;
+    
+    
+}
+.container{
+    max-width: 900px;
+    margin: auto;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 20px
+}
+.card{
+    background-color:aliceblue;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease-in-out;
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.card img{
+    width: 60px;
+    height: 60px;
+    margin-bottom: 10px;
+}
